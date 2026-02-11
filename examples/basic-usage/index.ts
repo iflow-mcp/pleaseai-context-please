@@ -1,5 +1,5 @@
-import { Context, MilvusVectorDatabase, MilvusRestfulVectorDatabase, AstCodeSplitter, LangChainCodeSplitter } from '@pleaseai/context-please-core';
-import { envManager } from '@pleaseai/context-please-core';
+import { Context, MilvusVectorDatabase, MilvusRestfulVectorDatabase, AstCodeSplitter, LangChainCodeSplitter } from '@iflow-mcp/pleaseai-context-please-core';
+import { envManager } from '@iflow-mcp/pleaseai-context-please-core';
 import * as path from 'path';
 
 // Try to load .env file

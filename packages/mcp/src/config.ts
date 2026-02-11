@@ -1,4 +1,4 @@
-import { envManager } from '@pleaseai/context-please-core'
+import { envManager } from '@iflow-mcp/pleaseai-context-please-core'
 
 export interface ContextMcpConfig {
   name: string

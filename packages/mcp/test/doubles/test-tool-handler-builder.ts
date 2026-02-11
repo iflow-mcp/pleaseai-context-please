@@ -1,7 +1,7 @@
-import { Context } from '@pleaseai/context-please-core'
-import { FakeEmbedding } from '@pleaseai/context-please-core/test/doubles/fake-embedding.js'
-import { FakeVectorDatabase } from '@pleaseai/context-please-core/test/doubles/fake-vector-database.js'
-import { TestContextBuilder } from '@pleaseai/context-please-core/test/doubles/test-context-builder.js'
+import { Context } from '@iflow-mcp/pleaseai-context-please-core'
+import { FakeEmbedding } from '@iflow-mcp/pleaseai-context-please-core/test/doubles/fake-embedding.js'
+import { FakeVectorDatabase } from '@iflow-mcp/pleaseai-context-please-core/test/doubles/fake-vector-database.js'
+import { TestContextBuilder } from '@iflow-mcp/pleaseai-context-please-core/test/doubles/test-context-builder.js'
 import { ToolHandlers } from '../../src/handlers.js'
 import { FakeSnapshotManager } from './fake-snapshot-manager.js'
 

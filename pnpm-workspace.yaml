@@ -1,9 +1,6 @@
 packages:
-  - packages/*
-  - '!packages/chrome-extension'
-  - '!packages/vscode-extension'
-  - examples/*
-
+  - packages/core
+  - packages/mcp
 
 ignoredBuiltDependencies:
   - faiss-node

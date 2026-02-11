@@ -1,7 +1,7 @@
 import * as fs from 'node:fs'
 import * as os from 'node:os'
 import * as path from 'node:path'
-import { Context, HuggingFaceEmbedding, VectorDatabaseFactory } from '@pleaseai/context-please-core'
+import { Context, HuggingFaceEmbedding, VectorDatabaseFactory } from '@iflow-mcp/pleaseai-context-please-core'
 import { afterAll, beforeAll, describe, expect, it } from 'vitest'
 
 // Check if FAISS is available before running tests

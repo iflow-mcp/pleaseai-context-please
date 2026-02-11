@@ -1,5 +1,5 @@
 import * as path from 'node:path'
-import { Context } from '@pleaseai/context-please-core'
+import { Context } from '@iflow-mcp/pleaseai-context-please-core'
 import { afterEach, beforeEach, describe, expect, it, vi } from 'vitest'
 import { ToolHandlers } from '../../src/handlers.js'
 import { FakeSnapshotManager } from '../doubles/fake-snapshot-manager.js'

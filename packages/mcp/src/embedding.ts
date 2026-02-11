@@ -1,4 +1,4 @@
-import { GeminiEmbedding, HuggingFaceEmbedding, OllamaEmbedding, OpenAIEmbedding, VoyageAIEmbedding } from '@pleaseai/context-please-core'
+import { GeminiEmbedding, HuggingFaceEmbedding, OllamaEmbedding, OpenAIEmbedding, VoyageAIEmbedding } from '@iflow-mcp/pleaseai-context-please-core'
 import { ContextMcpConfig } from './config.js'
 
 // Helper function to create embedding instance based on provider

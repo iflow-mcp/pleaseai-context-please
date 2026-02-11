@@ -10,7 +10,7 @@ import {
   CallToolRequestSchema,
   ListToolsRequestSchema,
 } from '@modelcontextprotocol/sdk/types.js'
-import { Context, LibSQLVectorDatabase, MilvusVectorDatabase, QdrantVectorDatabase, VectorDatabase, VectorDatabaseFactory, VectorDatabaseType } from '@pleaseai/context-please-core'
+import { Context, LibSQLVectorDatabase, MilvusVectorDatabase, QdrantVectorDatabase, VectorDatabase, VectorDatabaseFactory, VectorDatabaseType } from '@iflow-mcp/pleaseai-context-please-core'
 
 // Import our modular components
 import { ContextMcpConfig, createMcpConfig, logConfigurationSummary, showHelpMessage } from './config.js'

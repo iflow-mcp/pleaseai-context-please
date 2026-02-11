@@ -1,6 +1,6 @@
 import * as fs from 'node:fs'
 import * as path from 'node:path'
-import { COLLECTION_LIMIT_MESSAGE, Context } from '@pleaseai/context-please-core'
+import { COLLECTION_LIMIT_MESSAGE, Context } from '@iflow-mcp/pleaseai-context-please-core'
 import { SnapshotManager } from './snapshot.js'
 import { ensureAbsolutePath, trackCodebasePath, truncateContent } from './utils.js'
 
@@ -365,7 +365,7 @@ export class ToolHandlers {
       await this.context.getLoadedIgnorePatterns(absolutePath)
 
       // Initialize file synchronizer with proper ignore patterns (including project-specific patterns)
-      const { FileSynchronizer } = await import('@pleaseai/context-please-core')
+      const { FileSynchronizer } = await import('@iflow-mcp/pleaseai-context-please-core')
       const ignorePatterns = this.context.getIgnorePatterns() || []
       console.log(`[BACKGROUND-INDEX] Using ignore patterns: ${ignorePatterns.join(', ')}`)
       const synchronizer = new FileSynchronizer(absolutePath, ignorePatterns)

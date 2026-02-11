@@ -1,5 +1,5 @@
 import * as fs from 'node:fs'
-import { Context, FileSynchronizer } from '@pleaseai/context-please-core'
+import { Context, FileSynchronizer } from '@iflow-mcp/pleaseai-context-please-core'
 import { SnapshotManager } from './snapshot.js'
 
 export class SyncManager {

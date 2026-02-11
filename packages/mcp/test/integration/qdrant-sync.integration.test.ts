@@ -1,6 +1,6 @@
 import type { StartedQdrantContainer } from '@testcontainers/qdrant'
 import * as path from 'node:path'
-import { Context, QdrantVectorDatabase } from '@pleaseai/context-please-core'
+import { Context, QdrantVectorDatabase } from '@iflow-mcp/pleaseai-context-please-core'
 import { QdrantContainer } from '@testcontainers/qdrant'
 import { afterAll, afterEach, beforeAll, beforeEach, describe, expect, it } from 'vitest'
 import { FakeEmbedding } from '../../../core/test/doubles/fake-embedding.js'
